@@ -1050,6 +1050,52 @@ footer.site-footer {
   .featured-stills img { flex: unset; width: 100%; max-width: 400px; height: 140px; }
 }
 
+.yt-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px 24px;
+  margin-top: 24px;
+}
+.yt-grid-item {
+  display: flex;
+  flex-direction: column;
+}
+.yt-grid-item .yt-embed {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+.yt-grid-item .yt-embed iframe {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border: 0;
+}
+.yt-grid-item .yt-info {
+  margin-top: 10px;
+}
+.yt-grid-item .yt-info h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  line-height: 1.3;
+}
+.yt-grid-item .yt-info .yt-channel {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  margin-top: 4px;
+}
+@media (max-width: 700px) {
+  .yt-grid { grid-template-columns: 1fr; gap: 28px; }
+}
+
 .and-more-text {
   text-align: center;
   font-family: 'Playfair Display', serif;
@@ -1333,10 +1379,100 @@ textarea.form-control {
         Currently editing for <a href="https://www.youtube.com/@morgansvlogs" target="_blank" rel="noopener">morgansvlogs</a> &middot; 600K+ subscribers
       </div>
 
-      <div class="featured-work">
-        <div class="featured-header">
-          <h3>Featured Work</h3>
+      <div class="featured-header">
+        <h3>YouTube</h3>
+      </div>
+
+      <div class="yt-grid">
+        <div class="yt-grid-item">
+          <div class="yt-embed">
+            <iframe src="https://www.youtube.com/embed/p0Oww9nqt7Y?rel=0" title="A Secret I've Been Too Afraid To Share... I'm ACTUALLY Moving!!" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="yt-info">
+            <h4>A Secret I&rsquo;ve Been Too Afraid To Share... I&rsquo;m ACTUALLY Moving!!</h4>
+            <p class="yt-channel">morgansvlogs &middot; 443K views</p>
+          </div>
         </div>
+        <div class="yt-grid-item">
+          <div class="yt-embed">
+            <iframe src="https://www.youtube.com/embed/ddxDRVivttw?rel=0" title="TASTING TRADER JOES HOLIDAY SNACKS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="yt-info">
+            <h4>TASTING TRADER JOES HOLIDAY SNACKS</h4>
+            <p class="yt-channel">morgansvlogs &middot; 489K views</p>
+          </div>
+        </div>
+        <div class="yt-grid-item">
+          <div class="yt-embed">
+            <iframe src="https://www.youtube.com/embed/DUCvFiBhtPw?rel=0" title="MY APARTMENT TOUR!!" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="yt-info">
+            <h4>MY APARTMENT TOUR!!</h4>
+            <p class="yt-channel">morgansvlogs &middot; 390K views</p>
+          </div>
+        </div>
+        <div class="yt-grid-item">
+          <div class="yt-embed">
+            <iframe src="https://www.youtube.com/embed/UDEvmAthf1E?rel=0" title="It's Time for a FULL Life Reset..." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="yt-info">
+            <h4>It&rsquo;s Time for a FULL Life Reset...</h4>
+            <p class="yt-channel">morgansvlogs &middot; 356K views</p>
+          </div>
+        </div>
+        <div class="yt-grid-item">
+          <div class="yt-embed">
+            <iframe src="https://www.youtube.com/embed/4m6MY0yKrcM?rel=0" title="I've Been Dreading This…" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="yt-info">
+            <h4>I&rsquo;ve Been Dreading This&hellip;</h4>
+            <p class="yt-channel">morgansvlogs &middot; 312K views</p>
+          </div>
+        </div>
+        <div class="yt-grid-item">
+          <div class="yt-embed">
+            <iframe src="https://www.youtube.com/embed/wkOyJUVkD9k?rel=0" title="Cleaning My DISGUSTING Garage... I Got Rid of EVERYTHING" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="yt-info">
+            <h4>Cleaning My DISGUSTING Garage... I Got Rid of EVERYTHING</h4>
+            <p class="yt-channel">morgansvlogs &middot; 305K views</p>
+          </div>
+        </div>
+        <div class="yt-grid-item">
+          <div class="yt-embed">
+            <iframe src="https://www.youtube.com/embed/cBOoY1VwFAk?rel=0" title="OUR HOLIDAY FAMILY GIFT EXCHANGE!!" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="yt-info">
+            <h4>OUR HOLIDAY FAMILY GIFT EXCHANGE!!</h4>
+            <p class="yt-channel">morgansvlogs</p>
+          </div>
+        </div>
+        <div class="yt-grid-item">
+          <div class="yt-embed">
+            <iframe src="https://www.youtube.com/embed/HTljygm5oMI?rel=0" title="We Tested Every Level of Dining On Royal Caribbean!" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="yt-info">
+            <h4>We Tested Every Level of Dining On Royal Caribbean!</h4>
+            <p class="yt-channel">La Floating Adventures</p>
+          </div>
+        </div>
+        <div class="yt-grid-item">
+          <div class="yt-embed">
+            <iframe src="https://www.youtube.com/embed/_1qype4vrbg?rel=0" title="TASTING DRIVE THRU HOLIDAY MILKSHAKES!" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="yt-info">
+            <h4>TASTING DRIVE THRU HOLIDAY MILKSHAKES!</h4>
+            <p class="yt-channel">Vicki Adams</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:64px">
+      <div class="featured-header">
+        <h3>Film &amp; Television</h3>
+      </div>
+
+      <div class="featured-work" style="margin-top:24px">
         <div class="featured-stills">
           <img src="stills/artemisia-2.webp" alt="Portrait of Artemisia - still" loading="lazy">
           <img src="stills/artemisia-3.webp" alt="Portrait of Artemisia - still" loading="lazy">
@@ -1421,6 +1557,7 @@ textarea.form-control {
             <a href="https://www.youtube.com/watch?v=6GNJyvp0xpM" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:9px 20px;background:var(--btn-bg);color:var(--btn-text);font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.08em;text-decoration:none;border-radius:10px;transition:background 0.3s ease,transform 0.2s ease">Watch Film <span>&rarr;</span></a>
           </div>
         </div>
+      </div>
       </div>
 
       <!-- DIGITAL & SOCIAL — hidden for now, re-add when ready
